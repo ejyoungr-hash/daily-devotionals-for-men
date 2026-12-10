@@ -263,9 +263,9 @@
   <nav class="menu" aria-label="Page menu">
     <span class="menu-label">Menu</span>
     <a href="#today" id="todayMenuLink">Today</a>
-    <a href="#next-series">This week</a>
+    <a href="#next-series" id="nextSeriesMenuLink">Next week</a>
     <a href="#archive" class="archive-link">Archive — previous days</a>
-    <a href="#week">Previous week</a>
+    <a href="#week" id="weekMenuLink">This week</a>
     <a href="#other">Other sites</a>
   </nav>
 </div>
@@ -283,17 +283,17 @@
 
   <!-- TODAY -->
   <div class="section-head anchor" id="today">
-    <h2>Today's devotional</h2>
+    <h2 id="todayHeading">Today's devotional</h2>
     <p>About 10–15 minutes to read and reflect</p>
   </div>
   <article class="today-card" id="todayCard" aria-label="Today's devotional"></article>
 
   <!-- NEXT SERIES -->
   <div class="section-head anchor" id="next-series">
-    <h2>This week — Days 36–42</h2>
-    <p>Tuesday, December 8 – Monday, December 14 · one theme a day</p>
+    <h2 id="nextSeriesHeading">Next week — Days 43–49</h2>
+    <p>Tuesday, December 15 – Monday, December 21 · one theme a day</p>
   </div>
-  <p class="next-intro">This week’s devotionals — Days 36–42, Tuesday, December 8 through Monday, December 14. Today’s reading up top is chosen by the calendar date; tap any day below to open its full devotional in the reader.</p>
+  <p class="next-intro" id="nextIntro">Upcoming devotionals — Days 43–49, Tuesday, December 15 through Monday, December 21. Today’s reading up top is chosen by the calendar date; tap any day below to open its full devotional in the reader.</p>
   <ul class="plan-list" id="nextList"></ul>
 
   <!-- ARCHIVE -->
@@ -335,10 +335,10 @@
     <div class="reader-body" id="readerBody"></div>
   </section>
 
-  <!-- PREVIOUS WEEK -->
+  <!-- WEEK — DAYS 36-42 (label follows the calendar date) -->
   <div class="section-head anchor" id="week">
-    <h2>Previous week</h2>
-    <p>Tuesday, December 1 – Monday, December 7 · tap any day to open it in the reader</p>
+    <h2 id="weekHeading">This week — Days 36–42</h2>
+    <p>Tuesday, December 8 – Monday, December 14 · tap any day to open it in the reader</p>
   </div>
   <ul class="plan-list" id="planList"></ul>
 
@@ -1046,30 +1046,144 @@
       action: "Bring one hidden thing into the light today — confess it to God plainly, and where it involves another person, take the first step toward making it right instead of keeping it concealed.",
       status: "delivered",
       series: "next"
+    },
+    {
+      day: 43,
+      date: "Tuesday, December 15, 2026",
+      shortDate: "Tue, Dec 15",
+      title: "Lifting holy hands in prayer",
+      ref: "1 Timothy 2:8",
+      verseKJV: "\"I will therefore that men pray every where, lifting up holy hands, without wrath and doubting.\"",
+      verseESV: "\"I desire then that in every place the men should pray, lifting holy hands without anger or quarreling;\"",
+      verseNLT: "\"In every place of worship, I want men to pray with holy hands lifted up to God, free from anger and controversy.\"",
+      thought: "Paul says he wants men to pray in every place, lifting holy hands. The raised hands are a picture of a man reaching toward God with nothing hidden and nothing held back. But the emphasis is not only on the posture; it is on the hands being holy. The hands a man lifts in prayer are the same hands he works with, leads with, and touches his family with, and God cares what those hands have been doing.\n\nHoly hands mean a clean life brought honestly before God. A man cannot lift his hands in worship on Sunday and use them for dishonesty, cruelty, or selfishness through the week and expect the contradiction not to matter. Prayer is not a way to cover an unclean life; it is where a man brings that life to God to be cleansed and set right.\n\nPaul adds, \"without anger or quarreling.\" A man who comes to prayer still holding wrath against another person brings that wrath with him. God calls him to lay it down. Prayer softens a hard heart, because a man who truly stands before a holy and merciful God finds it harder to keep nursing anger toward the people around him.\n\nLifted hands also show surrender. Open hands hold no weapon, make no fist, and grasp at nothing. They say, without words, that God is trusted and obeyed. That is the posture God wants from men in prayer — clean hands, a settled heart, and a life open before him in every place, not only in public worship.",
+      prayer: "Lord, I lift my hands to you in prayer, and I ask you to make them holy. Search my life for anything unclean in my work, my words, or my dealings with others, and cleanse me. Take anger and quarreling out of my heart, and help me lay down every grudge I have been holding. Teach me to pray with open hands and a surrendered heart, in every place, every day.",
+      action: "Pray today with your hands lifted and open, and before you ask God for anything, confess anything unclean in your life and lay down one anger or grudge you have been carrying.",
+      status: "delivered",
+      series: "next"
+    },
+    {
+      day: 44,
+      date: "Wednesday, December 16, 2026",
+      shortDate: "Wed, Dec 16",
+      title: "Praying for your family",
+      ref: "Job 1:5",
+      verseKJV: "\"And it was so, when the days of their feasting were gone about, that Job sent and sanctified them, and rose up early in the morning, and offered burnt offerings according to the number of them all: for Job said, It may be that my sons have sinned, and cursed God in their hearts. Thus did Job continually.\"",
+      verseESV: "\"And when the days of the feast had run their course, Job would send and consecrate them, and he would rise early in the morning and offer burnt offerings according to the number of them all. For Job said, 'It may be that my children have sinned, and cursed God in their hearts.' Thus Job did continually.\"",
+      verseNLT: "\"When these celebrations ended—sometimes after several days—Job would purify his children. He would get up early in the morning and offer a burnt offering for each of them. For Job said to himself, 'Perhaps my children have sinned and have cursed God in their hearts.' This was Job's regular practice.\"",
+      thought: "Job's children were grown, with homes and feasts of their own, yet Job still rose early in the morning to pray and offer sacrifice for each one of them. He did not assume they were fine because they looked fine. He thought about their hearts, about what might have happened in secret, and he brought them before God continually. That was his regular practice, not a one-time concern.\n\nA man cannot control the hearts of his family, and he cannot follow them everywhere they go. But he can do what Job did: he can carry them to God in prayer, by name, one by one. Prayer for family is not a last resort when trouble comes. It is a steady, daily work, done early and often, whether there is a visible crisis or not.\n\nNotice that Job prayed for what he could not see. \"It may be that my children have sinned... in their hearts.\" A father, a husband, a grandfather sees only part of the story. God sees the heart. Praying for family means entrusting to God the parts no man can reach — the hidden temptations, the quiet struggles, the decisions being made out of sight.\n\nJob's example also shows that prayer costs something. It cost him sleep, time, and offerings. Praying for family will cost a man time and attention too, but there is no better use of either. The people God has placed in a man's home and family are his first prayer responsibility, and faithfulness there begins on his knees.",
+      prayer: "Lord, I bring my family before you today, each one by name. You see their hearts in ways I never can. Guard them from hidden sin, strengthen them in temptation, and draw them close to you. Forgive me for the times I have worried about them more than I have prayed for them. Make praying for my family my regular practice, early and often, for as long as I live.",
+      action: "Pray for each member of your family by name today, one by one, asking God to guard their hearts and draw them to himself. Make it a set time, not a passing thought.",
+      status: "delivered",
+      series: "next"
+    },
+    {
+      day: 45,
+      date: "Thursday, December 17, 2026",
+      shortDate: "Thu, Dec 17",
+      title: "Diligent in his work",
+      ref: "Proverbs 22:29",
+      verseKJV: "\"Seest thou a man diligent in his business? he shall stand before kings; he shall not stand before mean men.\"",
+      verseESV: "\"Do you see a man skillful in his work? He will stand before kings; he will not stand before obscure men.\"",
+      verseNLT: "\"Do you see any truly competent workers? They will serve kings rather than working for ordinary people.\"",
+      thought: "The proverb asks a question: \"Do you see a man skillful in his work?\" Diligence is something that can be seen. It shows in work done carefully, finished properly, and carried through without excuses. A diligent man does not need to announce his worth; his work speaks for him, and over time, people who matter take notice.\n\nDiligence is more than being busy. A man can be busy all day and accomplish little that lasts. The skillful worker pays attention to quality. He learns his trade, improves at it, shows up prepared, and does the job right even when no one is checking. That kind of work honors God, serves other people well, and builds a reputation that opens doors.\n\nThe promise is that such a man \"will stand before kings.\" God is not guaranteeing fame or promotion on a man's timetable. He is stating how the world ordinarily works under his ordering: faithful, excellent work rises. It is trusted with more. It is called into rooms that careless work never enters. A man who wants greater responsibility should first be diligent with the responsibility already in his hands.\n\nDiligence also guards a man's character. Idleness and sloppy work breed restlessness and shame, while steady, skillful work brings a quiet satisfaction. Whatever the work is — at a job, at home, or in service to others — a man should do it as work worth doing well, because it is done before God first of all.",
+      prayer: "Lord, make me diligent and skillful in my work. Forgive me for careless effort, unfinished tasks, and work done only to be seen. Teach me to value quality, to keep learning, and to finish what I start. Let my work honor you and serve the people around me well. Whatever responsibility you place in my hands, help me handle it faithfully and do it right, even when no one is watching.",
+      action: "Take one task today that you might normally rush or leave half done, and do it carefully and completely, as skillful work. Finish it properly before moving on to the next thing.",
+      status: "delivered",
+      series: "next"
+    },
+    {
+      day: 46,
+      date: "Friday, December 18, 2026",
+      shortDate: "Fri, Dec 18",
+      title: "Guarding your eyes",
+      ref: "Job 31:1",
+      verseKJV: "\"I made a covenant with mine eyes; why then should I think upon a maid?\"",
+      verseESV: "\"I have made a covenant with my eyes; how then could I gaze at a virgin?\"",
+      verseNLT: "\"I made a covenant with my eyes not to look with lust at a young woman.\"",
+      thought: "Job made a covenant with his eyes. A covenant is not a passing intention or a hope to do better; it is a settled agreement, decided in advance. Job did not wait until temptation was in front of him to decide what he would do. He settled the matter beforehand: his eyes would not look with lust, and his mind would not dwell where his eyes were not permitted to go.\n\nThat is wisdom every man needs. Temptation rarely begins with an action; it begins with a look, and then a second look, and then a mind that lingers. A man who guards his eyes is guarding the gate. What he refuses to gaze at has far less power to take root in his heart, his thoughts, and eventually his conduct.\n\nGuarding the eyes is a daily, practical discipline. It means turning away quickly instead of studying what should not be studied. It means being honest about the places, the screens, and the habits that feed lust, and putting real boundaries around them. A covenant that costs nothing and changes nothing is not a covenant at all.\n\nJob's question is pointed: \"How then could I gaze?\" A man who has made this covenant has a reason ready when temptation comes. He is not merely avoiding sin; he is keeping his word before God, protecting his marriage and his family, and keeping his heart clean. Purity begins with what a man allows his eyes to rest on.",
+      prayer: "Lord, I make a covenant with my eyes today. Forgive me for the looks I have lingered on and the thoughts I have entertained. Give me the discipline to turn away quickly and the honesty to set real boundaries where I am weak. Guard my heart by guarding my eyes, and keep my mind clean and my marriage and family protected. Help me keep this covenant every day, in every place.",
+      action: "Name one source of temptation for your eyes — a habit, a place, or something on a screen — and put a concrete boundary around it today. Then practice turning away at the first look, not the second.",
+      status: "delivered",
+      series: "next"
+    },
+    {
+      day: 47,
+      date: "Saturday, December 19, 2026",
+      shortDate: "Sat, Dec 19",
+      title: "Humble yourselves before the Lord",
+      ref: "James 4:10",
+      verseKJV: "\"Humble yourselves in the sight of the Lord, and he shall lift you up.\"",
+      verseESV: "\"Humble yourselves before the Lord, and he will exalt you.\"",
+      verseNLT: "\"Humble yourselves before the Lord, and he will lift you up in honor.\"",
+      thought: "James gives a command and a promise. The command is for a man to humble himself; the promise is that God will lift him up. Notice the order. A man does not lift himself up and then ask God to bless it. He goes low before the Lord first, and the lifting is God's work, in God's time and God's way.\n\nHumbling yourself before the Lord means seeing yourself truthfully. It means admitting sin without excuses, acknowledging need without shame, and surrendering pride, plans, and reputation into God's hands. Pride tells a man to protect his image at all costs. Humility tells him his image is safe with God, and that being right with God matters more than looking strong before people.\n\nThis is not humiliation. God does not call a man low in order to crush him. He calls him low because that is where grace is received. A proud man cannot be taught, corrected, or led, because he is too busy defending himself. A humble man can be shaped by God, and a man shaped by God is a man God can use and, in his time, honor.\n\nThe lifting God promises may not look like the lifting a man would choose for himself. It may come as restored peace, renewed strength, a clear conscience, or trust given by others over time. But it will come from God's hand, and what God lifts up, no one can pull down. The way up, in God's kingdom, begins by going low before him.",
+      prayer: "Lord, I humble myself before you today. I lay down my pride, my excuses, and my need to look strong before other people. Show me my sin plainly, and give me a heart that receives correction without defending itself. I trust you to lift me up in your time and in your way. Keep me low before you, teachable and surrendered, and let any honor in my life come from your hand alone.",
+      action: "Humble yourself in one concrete way today: admit a fault plainly, ask forgiveness where you owe it, or accept correction without defending yourself. Do it before the Lord first, then before people.",
+      status: "delivered",
+      series: "next"
+    },
+    {
+      day: 48,
+      date: "Sunday, December 20, 2026",
+      shortDate: "Sun, Dec 20",
+      title: "The fear of the Lord is wisdom",
+      ref: "Proverbs 9:10",
+      verseKJV: "\"The fear of the Lord is the beginning of wisdom: and the knowledge of the holy is understanding.\"",
+      verseESV: "\"The fear of the Lord is the beginning of wisdom, and the knowledge of the Holy One is insight.\"",
+      verseNLT: "\"Fear of the Lord is the foundation of wisdom. Knowledge of the Holy One results in good judgment.\"",
+      thought: "Wisdom has a beginning, and a foundation, and it is the fear of the Lord. A man can gather information, experience, and advice for a lifetime, but if he does not stand in reverent awe before God, he has not yet begun to be wise. Everything else is built on this, or it is built on sand.\n\nThe fear of the Lord is not terror that drives a man away from God. It is the deep respect of a man who knows who God is — holy, righteous, and sovereign — and who orders his life accordingly. Such a man takes God's Word seriously, takes sin seriously, and takes his own smallness seriously. He does not treat God casually, and he does not treat his own opinions as the final word.\n\nThe second half of the verse pairs wisdom with knowledge: \"the knowledge of the Holy One is insight.\" Wisdom is not only an attitude; it grows as a man comes to know God himself. The more clearly a man sees God's holiness, mercy, and faithfulness, the better his judgment becomes in the ordinary decisions of life — at home, at work, and in his own heart.\n\nA man who fears the Lord makes different choices. He asks not only, \"Will this work?\" but, \"Is this right before God?\" That question, asked honestly and often, is the beginning of wisdom. And a beginning is meant to be built on, day after day, for the rest of a man's life.",
+      prayer: "Lord, teach me to fear you rightly. Give me a deep reverence for your holiness and a serious regard for your Word. Forgive me for the times I have treated you casually or trusted my own judgment above yours. As I come to know you more, give me insight and good judgment in every decision. Let the fear of the Lord be the foundation of my life, and build true wisdom on it.",
+      action: "Before one decision today, stop and ask, \"Is this right before God?\" — not only whether it will work. Then choose the course that honors the Lord, even if it is not the easiest one.",
+      status: "delivered",
+      series: "next"
+    },
+    {
+      day: 49,
+      date: "Monday, December 21, 2026",
+      shortDate: "Mon, Dec 21",
+      title: "Wait on the Lord",
+      ref: "Psalm 27:14",
+      verseKJV: "\"Wait on the Lord: be of good courage, and he shall strengthen thine heart: wait, I say, on the Lord.\"",
+      verseESV: "\"Wait for the Lord; be strong, and let your heart take courage; wait for the Lord!\"",
+      verseNLT: "\"Wait patiently for the Lord. Be brave and courageous. Yes, wait patiently for the Lord.\"",
+      thought: "The command is repeated twice in one verse: \"Wait for the Lord... wait for the Lord!\" David knew that waiting is hard enough to need saying again. A man wants answers now, relief now, and change now. God often works on a timetable that stretches a man's patience and tests whether his trust is real or only a matter of convenience.\n\nWaiting on the Lord is not doing nothing. It is an active, expectant trust — continuing to pray, continuing to obey, and refusing to take matters into his own hands in ways God has not directed. Many a man has made his situation worse by forcing a door God had not opened, simply because waiting felt too slow.\n\nBetween the two commands stands the encouragement: \"be strong, and let your heart take courage.\" Waiting takes courage. It takes courage to keep believing God is good when the answer has not come, and to keep doing right when doing wrong looks faster. The promise in the King James rendering is that God himself \"shall strengthen thine heart.\" The strength for the waiting comes from the One being waited on.\n\nDavid ends his psalm this way because he had learned it in trouble, not in comfort. A man who waits on the Lord is not forgotten by the Lord. God's timing is not God's absence. The heart that waits in courage will find, in time, that God was at work all along, and that the waiting itself was part of his care.",
+      prayer: "Lord, I will wait on you. When I am tempted to force an answer or take matters into my own hands, hold me back and strengthen my heart. Give me courage to keep praying, keep obeying, and keep trusting while I wait. Remind me that your timing is not your absence, and that you have not forgotten me. Be my strength in the waiting, today and for as long as it lasts.",
+      action: "Name one matter you have been trying to force, and deliberately entrust it to God's timing today. Pray about it once with open hands, then do the next right thing and leave the outcome with him.",
+      status: "delivered",
+      series: "next"
     }
   ];
 
-  /* ----- Today is chosen by the visitor's calendar date -----
-     On or before Monday, November 23, 2026 the site rests on Day 21.
-     Tuesday, November 24 is Day 22, and each following day steps
-     forward one day: Day 28 on Monday, November 30, Day 29 on
-     Tuesday, December 1, Day 35 on Monday, December 7, Day 36 on
-     Tuesday, December 8, reaching Day 42 on Monday, December 14.
-     After December 14 the site rests on Day 42, so one weekly
-     update covers the whole week. */
-  function computeTodayDay(){
-    var now = new Date();
-    var todayUTC = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
-    var baseUTC = Date.UTC(2026, 10, 24);
-    var diffDays = Math.floor((todayUTC - baseUTC) / 86400000);
-    if (diffDays < 0) return 21;
-    var day = 22 + diffDays;
-    return day > 42 ? 42 : day;
+  /* ----- Done / today / upcoming is derived from the calendar date -----
+     Each day's phase comes from comparing its own date with the
+     visitor's calendar date, never from a hard-coded status: a day
+     before today is "done", a day matching today is "today", and a
+     day after today is "upcoming". So Days 43-49 (December 15-21)
+     stay upcoming - with no done checkmark - until their dates
+     arrive, and Days 36-42 (December 8-14) are the current week
+     until December 14 has passed. The stored status field in the
+     data above is overridden here for the same reason. */
+  var MONTH_INDEX = { January:0, February:1, March:2, April:3, May:4, June:5,
+                      July:6, August:7, September:8, October:9, November:10, December:11 };
+  function parseDayDate(s){
+    var m = String(s).match(/([A-Za-z]+) (\d+), (\d+)/);
+    if (!m || !(m[1] in MONTH_INDEX)) return null;
+    return new Date(parseInt(m[3], 10), MONTH_INDEX[m[1]], parseInt(m[2], 10)).getTime();
   }
-  var todayDay = computeTodayDay();
-  DAYS.forEach(function(d){ d.today = (d.day === todayDay); });
-
-  var currentDay = todayDay;
+  var nowDate = new Date();
+  var todayStart = new Date(nowDate.getFullYear(), nowDate.getMonth(), nowDate.getDate()).getTime();
+  DAYS.forEach(function(d){
+    var t = parseDayDate(d.date);
+    d.phase = (t === null || t === todayStart) ? "today" : (t < todayStart ? "done" : "upcoming");
+    d.today = (d.phase === "today");
+    d.status = (d.phase === "upcoming") ? "upcoming" : "delivered";
+  });
+  var todayEntry = DAYS.filter(function(d){ return d.today; })[0] || null;
+  var todayDay = todayEntry ? todayEntry.day : null;
+  /* Reader starts on today when there is one; before Day 1 it rests
+     on Day 1, and after Day 49 on Day 49 (labelled most recent,
+     not today). */
+  var currentDay = todayDay || (todayStart < parseDayDate(DAYS[0].date) ? DAYS[0].day : DAYS[DAYS.length - 1].day);
   var activeFilter = "all";
 
   function byId(id){ return document.getElementById(id); }
@@ -1110,13 +1224,62 @@
     if (el) el.textContent = new Date().toLocaleDateString("en-US", { weekday: "long", year: "numeric", month: "long", day: "numeric" });
   }
 
+  /* ----- Week labels follow the calendar date -----
+     The two week sections (Days 36-42, December 8-14, and Days
+     43-49, December 15-21) are labelled by where today falls:
+     the week containing today is "This week", the first week
+     still ahead is "Next week" (any further week "Upcoming
+     week"), and a week that has passed is "Previous week" (any
+     older week "Earlier week"). Before December 15 that makes
+     December 15-21 the next/upcoming week and December 8-14
+     this week; from December 15 the labels step forward. */
+  var WEEK_RANGES = [
+    { startDay: 43, endDay: 49, headingId: "nextSeriesHeading", menuId: "nextSeriesMenuLink" },
+    { startDay: 36, endDay: 42, headingId: "weekHeading", menuId: "weekMenuLink" }
+  ];
+  function rangeStart(r){ return parseDayDate(DAYS[r.startDay - 1].date); }
+  function rangeEnd(r){ return parseDayDate(DAYS[r.endDay - 1].date); }
+  function weekLabel(r){
+    if (todayStart >= rangeStart(r) && todayStart <= rangeEnd(r)) return "This week";
+    if (todayStart < rangeStart(r)){
+      var ahead = WEEK_RANGES.filter(function(x){ return todayStart < rangeStart(x); })
+        .sort(function(a, b){ return rangeStart(a) - rangeStart(b); });
+      return ahead[0] === r ? "Next week" : "Upcoming week";
+    }
+    var passed = WEEK_RANGES.filter(function(x){ return todayStart > rangeEnd(x); })
+      .sort(function(a, b){ return rangeEnd(b) - rangeEnd(a); });
+    return passed[0] === r ? "Previous week" : "Earlier week";
+  }
+  function renderWeekLabels(){
+    WEEK_RANGES.forEach(function(r){
+      var label = weekLabel(r);
+      var heading = byId(r.headingId);
+      if (heading) heading.textContent = label + " \u2014 Days " + r.startDay + "\u2013" + r.endDay;
+      var menuLink = byId(r.menuId);
+      if (menuLink) menuLink.textContent = label;
+    });
+    var intro = byId("nextIntro");
+    if (intro){
+      var nextLabel = weekLabel(WEEK_RANGES[0]);
+      var opener = nextLabel === "This week" ? "This week\u2019s devotionals"
+        : nextLabel === "Previous week" ? "Previous week\u2019s devotionals"
+        : "Upcoming devotionals";
+      intro.textContent = opener + " \u2014 Days 43\u201349, Tuesday, December 15 through Monday, December 21. " +
+        "Today\u2019s reading up top is chosen by the calendar date; tap any day below to open its full devotional in the reader.";
+    }
+  }
+
   /* ----- Today card ----- */
   function renderToday(){
-    var d = DAYS.filter(function(x){ return x.today; })[0];
+    var d = todayEntry || DAYS[currentDay - 1];
+    var kicker = d.today ? "Today" : (d.phase === "upcoming" ? "Upcoming" : "Most recent");
+    var heading = byId("todayHeading");
+    if (heading) heading.textContent = d.today ? "Today's devotional"
+      : (d.phase === "upcoming" ? "Upcoming devotional" : "Most recent devotional");
     byId("todayCard").innerHTML =
       '<div class="today-banner"><div class="tb-left">' +
         '<span class="sun-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span>' +
-        '<div><p class="tb-kicker">Today \u00b7 Day ' + d.day + '</p><p class="tb-title">' + esc(d.title) + '</p></div>' +
+        '<div><p class="tb-kicker">' + kicker + ' \u00b7 Day ' + d.day + '</p><p class="tb-title">' + esc(d.title) + '</p></div>' +
       '</div><span class="tb-date">' + esc(d.date) + '</span></div>' +
       '<div class="today-body">' + devotionalBodyHTML(d) + '</div>';
   }
@@ -1130,9 +1293,11 @@
   }
   function matchesFilter(d){
     if (activeFilter === "all") return true;
-    if (activeFilter === "previous") return d.status === "delivered";
-    if (activeFilter === "upcoming") return d.status === "upcoming";
-    if (activeFilter === "unread") return d.status === "delivered";
+    /* Previous days are only days whose date has passed; today and
+       upcoming days never count as previous. */
+    if (activeFilter === "previous") return d.phase === "done";
+    if (activeFilter === "upcoming") return d.phase === "upcoming";
+    if (activeFilter === "unread") return d.phase !== "upcoming";
     return true;
   }
   function matchesSearch(d, q){
@@ -1149,12 +1314,15 @@
       return;
     }
     grid.innerHTML = list.map(function(d){
-      var badgeCls = d.status === "upcoming" ? "soon" : "";
-      var badgeTxt = d.status === "upcoming" ? ("Day " + d.day + " \u00b7 Coming") : ("Day " + d.day + (d.today ? " \u00b7 Today" : ""));
-      var statusTxt = d.status === "upcoming"
-        ? "Arrives " + d.shortDate + " \u00b7 5:00 a.m."
-        : "Tap to read";
-      return '<div class="day-card' + (d.status === "upcoming" ? " upcoming" : "") + (d.day === currentDay ? " selected" : "") + '" role="button" tabindex="0" data-day="' + d.day + '" aria-label="Open Day ' + d.day + ': ' + esc(d.title) + '">' +
+      /* Future days stay findable in the archive, but are badged
+         Upcoming so they never read as previous days. */
+      var badgeCls = d.phase === "upcoming" ? "soon" : "";
+      var badgeTxt = d.phase === "upcoming" ? ("Day " + d.day + " \u00b7 Upcoming")
+        : ("Day " + d.day + (d.today ? " \u00b7 Today" : ""));
+      var statusTxt = d.phase === "upcoming"
+        ? "Upcoming \u00b7 " + d.shortDate + " \u00b7 Tap to read"
+        : (d.today ? "Today \u00b7 Tap to read" : "Tap to read");
+      return '<div class="day-card' + (d.phase === "upcoming" ? " upcoming" : "") + (d.day === currentDay ? " selected" : "") + '" role="button" tabindex="0" data-day="' + d.day + '" aria-label="Open Day ' + d.day + ': ' + esc(d.title) + '">' +
         '<span class="day-badge ' + badgeCls + '">' + badgeTxt + '</span>' +
         '<div class="dc-main"><h3>' + esc(d.title) + '</h3>' +
         '<p class="dc-ref">' + esc(d.ref) + ' \u00b7 ' + esc(d.shortDate) + '</p>' +
@@ -1178,8 +1346,8 @@
   function renderReader(){
     var d = DAYS[currentDay - 1];
     var badge = byId("readerBadge");
-    badge.textContent = d.status === "upcoming" ? ("Day " + d.day + " \u00b7 Coming " + d.shortDate) : ("Day " + d.day + (d.today ? " \u00b7 Today" : ""));
-    badge.className = "day-badge" + (d.status === "upcoming" ? " soon" : "");
+    badge.textContent = d.phase === "upcoming" ? ("Day " + d.day + " \u00b7 Upcoming \u00b7 " + d.shortDate) : ("Day " + d.day + (d.today ? " \u00b7 Today" : ""));
+    badge.className = "day-badge" + (d.phase === "upcoming" ? " soon" : "");
     byId("readerTitle").textContent = d.title;
     byId("readerMeta").textContent = d.date + " \u00b7 " + d.ref;
     byId("readerBody").innerHTML = devotionalBodyHTML(d);
@@ -1213,22 +1381,25 @@
       });
     });
   }
+  function planItemHTML(d, dateText){
+    /* Only a day whose date has passed gets the done checkmark;
+       today is marked Today and a future day Upcoming, showing
+       its day number. */
+    var cls = d.phase === "done" ? "done" : (d.today ? "today" : "next-item");
+    var mark = d.phase === "done" ? "\u2713" : d.day;
+    var phaseTxt = d.phase === "done" ? "Done" : (d.today ? "Today" : "Upcoming");
+    return '<li class="' + cls + '" role="button" tabindex="0" data-day="' + d.day + '" aria-label="Open Day ' + d.day + ': ' + esc(d.title) + '"><span class="pn">' + mark + '</span><div><div class="pt">' + esc(d.title) + '</div><div class="pr">Day ' + d.day + ' \u00b7 ' + esc(d.ref) + ' \u00b7 ' + esc(dateText) + ' \u00b7 ' + phaseTxt + ' \u00b7 <span class="pr-tap">Tap to read</span></div></div></li>';
+  }
   function renderPlan(){
     var planEl = byId("planList");
-    planEl.innerHTML = DAYS.filter(function(d){ return d.day >= 29 && d.day <= 35; }).map(function(d){
-      var cls = d.status === "upcoming" ? "" : (d.today ? "today" : "done");
-      var mark = d.status === "delivered" && !d.today ? "\u2713" : d.day;
-      var tapHint = d.status === "upcoming" ? "" : ' \u00b7 <span class="pr-tap">Tap to read</span>';
-      return '<li class="' + cls + '" role="button" tabindex="0" data-day="' + d.day + '" aria-label="Open Day ' + d.day + ': ' + esc(d.title) + '"><span class="pn">' + mark + '</span><div><div class="pt">' + esc(d.title) + '</div><div class="pr">Day ' + d.day + ' \u00b7 ' + esc(d.ref) + ' \u00b7 ' + esc(d.shortDate) + tapHint + '</div></div></li>';
+    planEl.innerHTML = DAYS.filter(function(d){ return d.day >= 36 && d.day <= 42; }).map(function(d){
+      return planItemHTML(d, d.shortDate);
     }).join("");
     wirePlanList(planEl);
     var nextEl = byId("nextList");
     if (nextEl){
-      nextEl.innerHTML = DAYS.filter(function(d){ return d.day >= 36 && d.day <= 42; }).map(function(d){
-        var cls = d.today ? "today" : (d.status === "delivered" ? "done" : "next-item");
-        var mark = d.status === "delivered" && !d.today ? "\u2713" : d.day;
-        var tapHint = d.status === "upcoming" ? "" : ' \u00b7 <span class="pr-tap">Tap to read</span>';
-        return '<li class="' + cls + '" role="button" tabindex="0" data-day="' + d.day + '" aria-label="Open Day ' + d.day + ': ' + esc(d.title) + '"><span class="pn">' + mark + '</span><div><div class="pt">' + esc(d.title) + '</div><div class="pr">Day ' + d.day + ' \u00b7 ' + esc(d.ref) + ' \u00b7 ' + esc(d.date) + tapHint + '</div></div></li>';
+      nextEl.innerHTML = DAYS.filter(function(d){ return d.day >= 43 && d.day <= 49; }).map(function(d){
+        return planItemHTML(d, d.date);
       }).join("");
       wirePlanList(nextEl);
     }
@@ -1246,7 +1417,7 @@
   });
   byId("searchInput").addEventListener("input", renderGrid);
   byId("randomBtn").addEventListener("click", function(){
-    var delivered = DAYS.filter(function(d){ return d.status === "delivered"; });
+    var delivered = DAYS.filter(function(d){ return d.phase !== "upcoming"; });
     var pick = delivered[Math.floor(Math.random() * delivered.length)];
     openDay(pick.day, true);
   });
@@ -1267,6 +1438,7 @@
   });
 
   renderHeaderDate();
+  renderWeekLabels();
   renderToday();
   renderGrid();
   renderReader();
