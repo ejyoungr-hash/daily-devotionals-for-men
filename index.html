@@ -105,16 +105,29 @@
   .passage{
     background:var(--card-2); border:1px solid var(--line); border-radius:14px; padding:18px 20px; margin:0 0 20px;
   }
-  .passage .ref{font-size:.78rem; font-weight:800; letter-spacing:.09em; text-transform:uppercase; color:var(--gold); margin:0 0 8px}
+  .passage-head{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px 14px; margin:0 0 12px}
+  .passage .ref{font-size:.78rem; font-weight:800; letter-spacing:.09em; text-transform:uppercase; color:var(--gold); margin:0}
   .passage blockquote{
-    margin:0; font-family:"Newsreader", Georgia, serif; font-size:1.22rem; line-height:1.5; font-style:italic; font-weight:500;
+    margin:0; font-family:"Newsreader", Georgia, serif; font-size:1.18rem; line-height:1.55; font-style:italic; font-weight:500;
   }
-  .passage .version + .version{margin-top:15px; padding-top:15px; border-top:1px solid var(--line)}
   .passage .version-label{
     font-size:.74rem; font-weight:800; letter-spacing:.1em; text-transform:uppercase;
     color:var(--pine); margin:0 0 5px;
   }
-  .passage .version blockquote{font-size:1.13rem}
+  /* Bible version switcher — one version shown at a time (KJV first) */
+  .version-switch{
+    display:inline-flex; gap:3px; padding:3px; border-radius:999px;
+    background:var(--bg-soft); border:1px solid var(--line-strong);
+  }
+  .version-btn{
+    border:0; background:transparent; color:var(--muted);
+    font-size:.82rem; font-weight:800; letter-spacing:.06em;
+    padding:7px 15px; min-height:36px; border-radius:999px;
+    transition:background .15s ease, color .15s ease;
+  }
+  .version-btn:hover{color:var(--ink)}
+  .version-btn[aria-pressed="true"]{background:var(--gold); color:#241a05}
+  .version-btn[aria-pressed="true"]:hover{color:#241a05}
   .block-label{font-size:.78rem; font-weight:800; letter-spacing:.09em; text-transform:uppercase; color:var(--gold); margin:22px 0 7px}
   .block-label:first-of-type{margin-top:0}
   .dev-text{margin:0; color:var(--ink-soft); font-size:1.02rem; line-height:1.7}
@@ -1186,23 +1199,45 @@
   var currentDay = todayDay || (todayStart < parseDayDate(DAYS[0].date) ? DAYS[0].day : DAYS[DAYS.length - 1].day);
   var activeFilter = "all";
 
+  /* One Bible version is shown at a time, King James first; tapping
+     ESV or NLT swaps every passage on the page to that version, and
+     the choice carries over as other days are opened. */
+  var VERSIONS = [
+    { key: "KJV", name: "King James Version" },
+    { key: "ESV", name: "English Standard Version" },
+    { key: "NLT", name: "New Living Translation" }
+  ];
+  var selectedVersion = "KJV";
+  function versionName(key){
+    for (var i = 0; i < VERSIONS.length; i++){
+      if (VERSIONS[i].key === key) return VERSIONS[i].name;
+    }
+    return key;
+  }
+
   function byId(id){ return document.getElementById(id); }
   function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
   function paras(text){
     return text.split("\n\n").map(function(p){ return '<p class="dev-text">' + esc(p) + '</p>'; }).join("");
   }
+  function passageHTML(d, label, ref, prefix){
+    var buttons = VERSIONS.map(function(v){
+      return '<button type="button" class="version-btn" data-version="' + v.key + '"' +
+        ' aria-pressed="' + (v.key === selectedVersion ? "true" : "false") + '"' +
+        ' aria-label="Show the ' + v.name + '" title="' + v.name + '">' + v.key + '</button>';
+    }).join("");
+    return '<div class="passage" data-day="' + d.day + '" data-prefix="' + prefix + '">' +
+      '<div class="passage-head"><p class="ref">' + label + ' \u2014 ' + esc(ref) + '</p>' +
+      '<div class="version-switch" role="group" aria-label="Bible version">' + buttons + '</div></div>' +
+      '<p class="version-label">' + selectedVersion + ' \u00b7 ' + versionName(selectedVersion) + '</p>' +
+      '<blockquote>' + esc(d["verse" + prefix + selectedVersion]) + '</blockquote></div>';
+  }
   function devotionalBodyHTML(d, includeTitle){
     var h = "";
     if (d.verseKJV && d.verseESV && d.verseNLT){
-      h += '<div class="passage"><p class="ref">The passage \u2014 ' + esc(d.ref1 || d.ref) + '</p>' +
-        '<div class="version"><p class="version-label">KJV</p><blockquote>' + esc(d.verseKJV) + '</blockquote></div>' +
-        '<div class="version"><p class="version-label">ESV</p><blockquote>' + esc(d.verseESV) + '</blockquote></div>' +
-        '<div class="version"><p class="version-label">NLT</p><blockquote>' + esc(d.verseNLT) + '</blockquote></div></div>';
+      h += passageHTML(d, "The passage", d.ref1 || d.ref, "");
       if (d.verse2KJV && d.verse2ESV && d.verse2NLT){
-        h += '<div class="passage"><p class="ref">Also read \u2014 ' + esc(d.ref2) + '</p>' +
-          '<div class="version"><p class="version-label">KJV</p><blockquote>' + esc(d.verse2KJV) + '</blockquote></div>' +
-          '<div class="version"><p class="version-label">ESV</p><blockquote>' + esc(d.verse2ESV) + '</blockquote></div>' +
-          '<div class="version"><p class="version-label">NLT</p><blockquote>' + esc(d.verse2NLT) + '</blockquote></div></div>';
+        h += passageHTML(d, "Also read", d.ref2, "2");
       }
     } else if (d.verse){
       h += '<div class="passage"><p class="ref">The passage \u2014 ' + esc(d.ref) + '</p><blockquote>' + esc(d.verse) + '</blockquote></div>';
@@ -1406,6 +1441,28 @@
   }
 
   /* ----- Controls wiring ----- */
+  /* Bible version switcher: swap every passage on the page (today's
+     card, the reader, and any "Also read" passage) in place, so the
+     reader keeps their place and the choice sticks for other days. */
+  document.addEventListener("click", function(e){
+    var btn = e.target.closest ? e.target.closest(".version-btn") : null;
+    if (!btn) return;
+    var key = btn.getAttribute("data-version");
+    if (!key || key === selectedVersion) return;
+    selectedVersion = key;
+    Array.prototype.forEach.call(document.querySelectorAll(".passage[data-day]"), function(box){
+      var d = DAYS[parseInt(box.getAttribute("data-day"), 10) - 1];
+      if (!d) return;
+      var verse = d["verse" + (box.getAttribute("data-prefix") || "") + selectedVersion];
+      var quote = box.querySelector("blockquote");
+      if (quote && verse) quote.textContent = verse;
+      var label = box.querySelector(".version-label");
+      if (label) label.textContent = selectedVersion + " \u00b7 " + versionName(selectedVersion);
+      Array.prototype.forEach.call(box.querySelectorAll(".version-btn"), function(b){
+        b.setAttribute("aria-pressed", b.getAttribute("data-version") === selectedVersion ? "true" : "false");
+      });
+    });
+  });
   Array.prototype.forEach.call(document.querySelectorAll(".chip"), function(chip){
     chip.addEventListener("click", function(){
       activeFilter = chip.getAttribute("data-filter");
